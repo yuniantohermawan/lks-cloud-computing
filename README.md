@@ -17,11 +17,16 @@ Repository ini berisi file pendukung soal **Pipeline Laporan Nilai Sekolah**
 
 **Lewat browser:** buka file di GitHub, klik tombol **Raw** atau ikon **Download raw file**, lalu simpan.
 
-**Lewat AWS CloudShell** (ganti `NAMA-AKUN-GITHUB` dengan nama akun pemilik repository ini):
+**Lewat AWS CloudShell:**
 
 ```bash
-curl -O https://raw.githubusercontent.com/NAMA-AKUN-GITHUB/lks-sija-cloud-2026/main/data/nilai_siswa.csv
+curl -O https://raw.githubusercontent.com/yuniantohermawan/lks-cloud-computing/main/data/nilai_siswa.csv
+curl -O https://raw.githubusercontent.com/yuniantohermawan/lks-cloud-computing/main/data/nilai_susulan.csv
+curl -O https://raw.githubusercontent.com/yuniantohermawan/lks-cloud-computing/main/lambda/lambda_function.py
 ```
+
+Alamat Raw kode Lambda (untuk disalin ke editor Lambda):
+https://raw.githubusercontent.com/yuniantohermawan/lks-cloud-computing/main/lambda/lambda_function.py
 
 ## Format data
 
